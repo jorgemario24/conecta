@@ -1,0 +1,170 @@
+.ec-info-unfold-wrapper {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    -webkit-perspective: 2000px;   
+    perspective: 2000px;    
+}
+
+.ec-info-unfold-left,.ec-info-unfold-center,.ec-info-unfold-right {    
+    position: relative;
+    width: 33.33%;
+    height: 250px;
+    float: left;
+}
+
+.ec-info-unfold-left {    
+    transform: rotateY(180deg);
+    transform-origin: 100% 50%;
+    z-index: 50;
+}
+.ec-info-unfold-right {
+    transform: rotateY(-180deg);
+    transform-origin: 0% 50%;
+}
+
+.ec-info-unfold-left,.ec-info-unfold-right {
+    transition: 0.6s ease-in-out;
+}
+
+.ec-info-unfold-front,
+.ec-info-unfold-back {
+    position: absolute;    
+    display: block;
+    height: 100%;
+    width: 100%;    
+    top: 0;    
+}
+.ec-info-unfold-front,
+.ec-info-unfold-back,
+.ec-info-unfold-left,.ec-info-unfold-center,.ec-info-unfold-right{
+    background:#efe9e9;
+}
+.ec-info-unfold-front {
+    transform: rotateY(180deg);
+    z-index: 25;
+}
+
+.ec-info-unfold-back {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    z-index: 20;
+}
+
+.ec-info-unfold-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    padding: 40px;
+    box-sizing: border-box;
+    overflow: hidden;    
+}
+
+.ec-info-unfold-close {
+    position: absolute;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: none;
+    background-color: #00000083;
+    color: white;
+    z-index: 99;
+    width: 30px;
+    height: 30px;
+    font-size: 1em;    
+    top: 10px;
+    right: 10px;
+    border-radius: 50%;    
+    cursor: pointer;
+    
+}
+.ec-info-unfold-close:hover{
+    background: #000;
+}
+.ec-info-unfold-left.ec-iu-visible, .ec-info-unfold-right.ec-iu-visible {
+  transform: rotateY(0deg);
+  transition: 0.6s ease-in-out;
+}
+.ec-info-unfold-back.ec-iu-visible {
+  z-index: 99;
+}
+.ec-iu-hr{
+    border: 3px solid #000;
+    width: 25px;
+    transition: all .3s linear;
+}
+
+.ec-iu-title {
+    font-size: 32px;
+    color: #000;
+    padding: 0;
+    margin: 10px 0;
+    transition: all .3s linear;
+}
+
+.ec-iu-desc,
+.ec-iu-desc p,
+.ec-iu-desc-lists{
+    font-size: 14px;
+    color: #000;
+    padding: 0;
+    margin: 10px 0;
+    transition: all .3s linear;
+    text-align: center;
+}
+
+.ec-iu-button {
+    background: #00000069;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: all .3s linear;
+}
+.ec-iu-button:hover {
+    background: #000;
+    color: #fff;
+}
+
+.ec-iu-f-button {
+    cursor: pointer;
+}
+@media (max-width: 767px) {
+.ec-info-unfold-wrapper {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.ec-info-unfold-left,.ec-info-unfold-center,.ec-info-unfold-right {
+    width: 100%;
+    transform: rotateY(180deg);
+}
+
+.ec-info-unfold-right, .ec-info-unfold-center,.ec-info-unfold-left {
+    transform-origin: unset;
+    transform: rotate(0);
+}
+
+.ec-info-unfold-left .ec-info-unfold-front {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.ec-info-unfold-close {
+    opacity: 0;
+    visibility: hidden;
+    display: none !important;
+}
+.ec-info-unfold-center {
+    margin: 20px 0;
+}
+}

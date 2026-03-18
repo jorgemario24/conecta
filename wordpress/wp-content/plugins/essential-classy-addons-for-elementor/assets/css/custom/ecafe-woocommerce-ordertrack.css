@@ -1,0 +1,13 @@
+.ec-order-track-wrapper.ecwotcolumn form.woocommerce-form-track-order {
+    display: flex;
+    flex-direction: column;
+}
+.ec-order-track-wrapper.ecwotcolumn form.woocommerce-form-track-order .form-row {
+    width:100%;
+}
+.ec-order-track-wrapper.brddsb .woocommerce .order_details,
+.ec-order-track-wrapper.brddsb .woocommerce .order_details tr,
+.ec-order-track-wrapper.brddsb .woocommerce .order_details th,
+.ec-order-track-wrapper.brddsb .woocommerce .order_details td {
+    border: 0px solid #0000;
+}

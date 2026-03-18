@@ -1,0 +1,24 @@
+button.ecbctop {
+	position: fixed;
+	right: 5%;
+	bottom: 5%;
+	opacity: 0;
+	visibility: hidden;
+	outline: none;
+	cursor: pointer;
+	display: flex;
+    align-items: center;
+    justify-content: center;
+}
+button.ecbctop.ecbctshow {
+	opacity: 1;
+	visibility: visible;
+	z-index: 9999;
+}
+button.ecbctop.layoutleft {
+	left: 5%;
+	right: auto;
+}
+button.ecbctop, button.ecbctop i, button.ecbctop svg{
+    transition: all .3s linear
+}

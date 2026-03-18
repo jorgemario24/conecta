@@ -1,0 +1,25 @@
+.ec-jet-text-wrapper .eca-jettext,
+.eca-jet-date,
+.eca-jet-time,
+.eca-jet-datetime,
+.ec-jet-textarea-wrapper,
+.ec-jet-textarea-wrapper p,
+.ec-jet-wsiwyg-wrapper,
+.ec-jet-wsiwyg-wrapper p,
+.eca-jet-image img,
+.ec-jet-number-wrapper,
+.ec-jet-text-wrapper,
+.ec-jet-wsiwyg-wrapper,
+.eca-jet-image{
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    transition: all .3s linear;
+}
+.ec-jet-wsiwyg-wrapper, .ec-jet-wsiwyg-wrapper p {
+    display: block;
+}
+.eca-jet-image img {
+    width: 300px;
+}

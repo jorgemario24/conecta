@@ -1,0 +1,112 @@
+.text-center {
+    justify-content: center;
+}
+.text-left {
+    justify-content: flex-start;
+}
+.text-right {
+    justify-content: flex-end;
+}
+.elementor-accordion .elementor-tab-title {
+    margin: 0;
+    padding: 15px 0;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    outline: none
+}
+.elementor-accordion .elementor-tab-title .elementor-accordion-icon {
+    width: 1.5em
+}
+.eca-accordion-wrapper .eca-accordion-header .elementor-accordion-icon-opened,
+.eca-accordion-wrapper .eca-accordion-header.active-accordion .elementor-accordion-icon-closed{
+    display: none !important;
+}
+.eca-accordion-wrapper .eca-accordion-header .elementor-accordion-icon-closed,
+.eca-accordion-wrapper .eca-accordion-header.active-accordion .elementor-accordion-icon-opened {
+    display: block !important;
+}
+.eca-accordion-wrapper .eca-accordion-item {
+    position: relative;
+    display: block;
+    width: 100%;
+    overflow-anchor: none;
+    transition: height 0.35s ease-in-out;
+	overflow:hidden;
+}
+.eca-accordion-content.active-accordion {
+    display: block;
+}
+.elementor-accordion-icon .fa {
+    font-size: inherit;
+    line-height: inherit;
+    width: auto;
+    height: auto;
+    top: auto;
+    word-spacing: inherit
+}
+.eca-accordion-wrapper .eca-accordion-item:last-child {
+    margin-bottom: 0
+}
+.eca-accordion-wrapper .eca-accordion-item .eca-accordion-content {
+    border: 0;
+	display:none;
+}
+.eca-accordion-wrapper .eca-accordion-item.active .eca-accordion-content {
+    display: flex;
+}
+.eca-accordion-wrapper.elementor-accordion .elementor-tab-title .elementor-accordion-icon.elementor-accordion-icon-left {
+	display: flex;
+	position: relative;
+	float: none;
+	text-align: left;	 
+	align-items: center
+}
+.eca-accordion-wrapper.elementor-accordion .elementor-tab-title {
+    position: relative;
+    display: flex;
+    align-items: center
+}
+.eca-accordion-wrapper .accordion-icon-prefix {
+    position: relative;
+    margin-right: 8px;
+}
+.eca-accordion-wrapper.elementor-accordion .elementor-tab-title .elementor-accordion-icon.elementor-accordion-icon-right {
+    position: relative;
+    display: flex;
+	float: none;
+    text-align: right;    
+    align-items: center;
+	width: max-content;
+}
+.eca-accordion-wrapper.elementor-accordion .elementor-tab-title,
+.eca-accordion-wrapper .eca-accordion-item .eca-accordion-content {
+    padding: 15px 20px;
+}
+.eca-accordion-header-in {
+    display: flex;
+    align-items: center;
+}
+.eca-accordion-wrapper.eca-icon-posright .eca-accordion-header {
+    justify-content: space-between;
+}
+.eca-accordion-wrapper,
+.eca-accordion-wrapper .eca-accordion-header,
+.eca-accordion-wrapper .eca-accordion-header .eca-accordion-header-in,
+.eca-accordion-wrapper .eca-accordion-header .elementor-accordion-icon-opened,
+.eca-accordion-wrapper .eca-accordion-header .elementor-accordion-icon-closed,
+.eca-accordion-wrapper .accordion-icon-prefix {
+    transition: all .3s linear
+}
+.eca-accordion-wrapper .eca-content-editor {
+    width: 100%;
+    height: 100%;
+}
+.ec-acc-autoplayprogress .eca-accordion-progress-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    background: #000;
+    width: 0;
+}

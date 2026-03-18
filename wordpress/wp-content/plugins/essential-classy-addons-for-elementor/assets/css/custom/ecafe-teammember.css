@@ -1,0 +1,342 @@
+.eca-row {
+    --bs-gutter-x: 1.5rem;
+    --bs-gutter-y: 0;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: calc(var(--bs-gutter-y)*-1);
+    margin-right: calc(var(--bs-gutter-x)/-2);
+    margin-left: calc(var(--bs-gutter-x)/-2)
+}
+
+.eca-row>* {
+    box-sizing: border-box;
+    flex-shrink: 0;
+    width: 100%;
+    max-width: 100%;
+    padding-right: calc(var(--bs-gutter-x)/2);
+    padding-left: calc(var(--bs-gutter-x)/2);
+    margin-top: var(--bs-gutter-y)
+}
+.eca-post-grid-listing-wrap .ec-grid-wrap {
+    padding: 10px
+}
+.ec-teammember-wrapper {
+    position: relative;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    padding: 15px;
+    border: 1px solid #00000012;
+    border-radius: 4px;    
+    overflow: hidden;
+    z-index: 1;
+}
+.ec-teammember-wrapper.layout4 .ec-teammember-wrap-main,
+.ec-teammember-wrapper.layout5 .ec-teammember-wrap-main{
+    flex-direction: column;
+    display: flex;
+}
+.ec-teammember-wrapper,
+.eca-icon-image,
+.ec-teammember-wrapper .eca-teammember-title,
+.ec-teammember-wrapper .eca-teammember-sub-title,
+.ec-teammember-wrapper .eca-teammember-desc,
+.ec-teammember-wrapper .eca-social-lists,
+.ec-teammember-wrapper .eca-social-lists li a,
+.ec-teammember-wrapper.ecboxeffectenable .ec-effects{
+    transition: all .3s linear;
+}
+.ec-teammember-wrap-main {
+    width: 100%;
+}
+.ec-teammember-wrapper .eca-teammember-title {
+    font-size: 30px;
+}
+.ec-teammember-wrapper .eca-teammember-sub-title {
+    font-size: 18px;
+}
+.ec-teammember-wrapper .eca-teammember-desc {
+    font-size: 16px;
+}
+.ec-teammember-wrapper.layout1 {
+    flex-direction: column;
+}
+
+.ec-teammember-wrapper .eca-icon i {
+    font-size: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ec-teammember-wrapper .eca-icon svg {
+    width: 50px;
+    height: 50px;
+}
+
+.ec-teammember-wrapper .eca-teammember-title,
+.ec-teammember-wrapper .eca-teammember-sub-title,
+.ec-teammember-wrapper .eca-teammember-desc,
+.ec-teammember-wrapper .eca-social-lists{
+    margin: 10px 0;
+}
+
+
+
+.ec-teammember-wrapper.layout2 .ec-teammember-wrap-left {
+    width: 30%;
+    padding: 0 10px;
+    display: flex;
+}
+
+.ec-teammember-wrapper.layout2 .ec-teammember-wrap-right {
+    width: 70%;
+    padding: 0 10px;
+}
+
+.ec-teammember-wrapper .eca-social-lists {
+    list-style: none;
+    display: flex;
+    padding: 0;
+}
+
+.ec-teammember-wrapper .eca-social-lists li a {
+    color: #000;
+}
+
+.ec-teammember-wrapper .eca-social-lists li {
+    margin: 0 5px;
+}
+
+.ec-teammember-wrapper.layout3 {
+    padding: 0;
+}
+
+.ec-teammember-wrapper.layout3 .ec-teammember-wrap-main {
+    padding: 15px;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.ec-teammember-wrapper.layout3 .eca-teammember-sub-title {
+    position: absolute;
+    right: 0;
+    top: 0;
+    writing-mode: vertical-lr;
+    opacity: 0;
+}
+
+.ec-teammember-wrapper.layout3 .eca-social-lists {
+     position: absolute;
+     right: 0;
+     bottom: 0;
+     writing-mode: vertical-lr;
+     opacity: 0;
+}
+.ec-teammember-wrapper.layout3 .ec-teammember-wrap-main,
+.ec-teammember-wrapper.layout3 .ec-teammember-wrap-main a,
+.ec-teammember-wrapper.layout3 .ec-teammember-wrap-main .eca-teammember-sub-title,
+.ec-teammember-wrapper.layout3 .ec-teammember-wrap-main .eca-teammember-title,
+.ec-teammember-wrapper.layout3 .ec-teammember-wrap-main .eca-teammember-desc,
+.ec-teammember-wrapper.layout3 .ec-teammember-wrap-main .eca-teammember-desc p{
+    color: #fff;
+    z-index: 99;
+}
+.ec-teammember-wrapper.layout3 .eca-social-lists li {
+    margin: 5px 0;
+}
+
+.ec-teammember-wrapper.layout3 .ec-teammember-wrap-main:hover .eca-teammember-sub-title,
+.ec-teammember-wrapper.layout3 .ec-teammember-wrap-main:hover .eca-social-lists{
+    opacity: 1;
+}
+
+.ec-teammember-wrapper.layout3 .ec-teammember-wrap-main:before {
+    content: '';
+    position: absolute;
+    background: #0000003b;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.ec-teammember-wrapper.layout4 .eca-teammember-sub-title,
+.ec-teammember-wrapper.layout5 .eca-teammember-sub-title{
+     position: absolute;
+     right: 0;
+     top: 0;
+     writing-mode: vertical-lr;
+     opacity: 0;
+     color: #fff;
+}
+
+.ec-teammember-wrapper.layout4 .ec-teammember-wrap-main:hover .eca-teammember-sub-title,
+.ec-teammember-wrapper.layout5 .ec-teammember-wrap-main:hover .eca-teammember-sub-title {
+    opacity: 1;
+}
+
+.ec-teammember-wrapper.layout4,
+.ec-teammember-wrapper.layout5,
+.ec-teammember-wrapper.layout8 {
+    padding: 0;
+}
+.ec-teammember-wrapper.layout4 .ec-teammember-wrap-bottom,
+.ec-teammember-wrapper.layout5 .ec-teammember-wrap-bottom,
+.ec-teammember-wrapper.layout8 .ec-teammember-wrap-bottom {
+    padding: 0 10px;
+}
+.ec-teammember-wrapper.layout4 .eca-social-lists,
+.ec-teammember-wrapper.layout5 .eca-social-lists {
+     position: absolute;
+     left: 0;
+     top: 0;
+     writing-mode: vertical-lr;
+     opacity: 0;
+}
+
+.ec-teammember-wrapper.layout4 .eca-social-lists li,
+.ec-teammember-wrapper.layout5 .eca-social-lists li {
+    margin: 5px 0;
+}
+
+.ec-teammember-wrapper.layout4 .eca-social-lists li a,
+.ec-teammember-wrapper.layout5 .eca-social-lists li a {
+    color: #fff;
+}
+
+.ec-teammember-wrapper.layout4 .ec-teammember-wrap-main:hover .eca-social-lists,
+.ec-teammember-wrapper.layout5 .ec-teammember-wrap-main:hover .eca-social-lists {
+    opacity: 1;
+}
+.ec-teammember-wrapper.layout5 .eca-teammember-sub-title {
+    right: auto;
+    left: 0;
+}
+
+.ec-teammember-wrapper.layout5 .eca-social-lists {
+    left: auto;
+    right: 0;
+}
+.ec-teammember-wrapper.layout6 .eca-social-lists {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+.ec-teammember-wrapper.layout6:hover {
+    background: #000000bf;
+}
+
+.ec-teammember-wrapper.layout6:hover .eca-social-lists {
+    z-index: 999999;
+    margin: 0;
+    opacity: 1;
+}
+.ec-teammember-wrapper.layout6 .ec-teammember-wrap-main,
+.ec-teammember-wrapper.layout7 .ec-teammember-wrap-main{
+    display: flex;
+    flex-direction: column;
+}
+.ec-teammember-wrap-right,
+.ec-teammember-wrap-bottom{
+    display: flex;
+    flex-direction: column;
+}
+.ec-teammember-wrapper.layout6 .eca-social-lists li a {
+    color: #fff;
+    font-size: 24px;
+}
+
+.ec-teammember-wrapper.layout6 .eca-social-lists li {
+    margin: 0 20px;
+}
+.ec-teammember-wrapper.layout7 .ec-teammember-wrap-in {
+    display: inline-flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+.ec-teammember-wrapper.ecboxeffectenable .ec-effects {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    background-color: transparent;
+    width: 100%;
+    height: 100%;
+    visibility: hidden;
+    opacity: 0
+}
+.ec-teammember-wrapper.ecboxeffectenable .ec-effects {
+    visibility: visible;
+    opacity: 1;
+    z-index: -1
+}
+
+
+.ec-teammember-wrapper.ecboxeffectenable.boxeffectleft .ec-effects {
+    left: -100%
+}
+
+.ec-teammember-wrapper.ecboxeffectenable.boxeffectleft:hover .ec-effects,
+.ec-grid-active .ec-teammember-wrapper.ecboxeffectenable.boxeffectleft .ec-effects{
+    left: 0
+}
+
+.ec-teammember-wrapper.ecboxeffectenable.boxeffectright .ec-effects {
+    right: -100%;
+    left: auto
+}
+
+.ec-teammember-wrapper.ecboxeffectenable.boxeffectright:hover .ec-effects,
+.ec-grid-active .ec-teammember-wrapper.ecboxeffectenable.boxeffectright .ec-effects{
+    right: 0
+}
+
+.ec-teammember-wrapper.ecboxeffectenable.boxeffecttop .ec-effects {
+    top: -100%
+}
+
+.ec-teammember-wrapper.ecboxeffectenable.boxeffecttop:hover .ec-effects,
+.ec-grid-active .ec-teammember-wrapper.ecboxeffectenable.boxeffecttop .ec-effects{
+    top: 0
+}
+
+.ec-teammember-wrapper.ecboxeffectenable.boxeffectbottom .ec-effects {
+    bottom: -100%;
+    top: auto
+}
+
+.ec-teammember-wrapper.ecboxeffectenable.boxeffectbottom:hover .ec-effects,
+.ec-grid-active .ec-teammember-wrapper.ecboxeffectenable.boxeffectbottom .ec-effects{
+    bottom: 0
+}
+.ec-teammember-wrapper .eca-social-list a {
+    position: relative;
+    display: flex;
+}
+.ec-teammember-wrapper.layout8 .eca-icon-image.eca-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+.ec-teammember-wrapper.layout8 .eca-icon-image.eca-icon {
+    display: flex;
+}
+@media (max-width: 767px) {
+    .ec-teammember-wrapper.layout2.ec-team-force-vertical-mobile {
+    flex-direction: column;
+}
+}

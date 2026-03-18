@@ -1,0 +1,1292 @@
+<wpml-config>
+    <elementor-widgets>
+         <widget name="ecafe-accordion">
+            <conditions>
+                <condition key="widgetType">ecafe-accordion</condition>
+            </conditions>
+            <fields-in-item items_of="accordionTabs">
+                 <field type="Accordion : Title" editor_type="LINE">accTitle</field>
+                <field type="Accordion : Content" editor_type="VISUAL">accContent</field>
+            </fields-in-item>
+        </widget>
+		<widget name="ecafe-acf-date">
+            <conditions>
+                <condition key="widgetType">ecafe-acf-date</condition>
+            </conditions>
+            <fields>
+                <field type="ACF : Date Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="ACF : Date Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-acf-date-time">
+            <conditions>
+                <condition key="widgetType">ecafe-acf-date-time</condition>
+            </conditions>
+            <fields>
+                <field type="ACF : Date Time Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="ACF : Date Time Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-acf-email">
+            <conditions>
+                <condition key="widgetType">ecafe-acf-email</condition>
+            </conditions>
+            <fields>
+                <field type="ACF : Email Text" editor_type="LINE">acfEmailStatic</field>
+				<field type="ACF : Email Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="ACF : Email Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-acf-image">
+            <conditions>
+                <condition key="widgetType">ecafe-acf-image</condition>
+            </conditions>
+            <fields>
+                <field type="ACF : Image Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="ACF : Image Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-acf-number">
+            <conditions>
+                <condition key="widgetType">ecafe-acf-number</condition>
+            </conditions>
+            <fields>
+                <field type="ACF : Number Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="ACF : Number Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-acf-text">
+            <conditions>
+                <condition key="widgetType">ecafe-acf-text</condition>
+            </conditions>
+            <fields>
+                <field type="ACF : Text Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="ACF : Text Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-acf-text-area">
+            <conditions>
+                <condition key="widgetType">ecafe-acf-text-area</condition>
+            </conditions>
+            <fields>
+                <field type="ACF : Text Area Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="ACF : Text Area Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-acf-time">
+            <conditions>
+                <condition key="widgetType">ecafe-acf-time</condition>
+            </conditions>
+            <fields>
+                <field type="ACF : Time Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="ACF : Time Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-acf-url">
+            <conditions>
+                <condition key="widgetType">ecafe-acf-url</condition>
+            </conditions>
+            <fields>
+                <field type="ACF : URL Text" editor_type="LINE">acfTextStatic</field>
+				<field type="ACF : URL Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="ACF : URL Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-acf-wysiwyg-editor">
+            <conditions>
+                <condition key="widgetType">ecafe-acf-wysiwyg-editor</condition>
+            </conditions>
+            <fields>
+                <field type="ACF : Image Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="ACF : Image Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-adv-text-block">
+            <conditions>
+                <condition key="widgetType">ecafe-adv-text-block</condition>
+            </conditions>
+            <fields>
+                <field type="Advanced Text Block : Content" editor_type="VISUAL">contentSrc</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-advanced-button">
+            <conditions>
+                <condition key="widgetType">ecafe-advanced-button</condition>
+            </conditions>
+            <fields>
+                <field type="Advanced Button : Text" editor_type="LINE">buttonText</field>
+                <field type="Advanced Button : Hover Text" editor_type="LINE">buttonHoverText</field>
+                <field type="Advanced Button : Hover Text Style 24" editor_type="LINE">buttonHoverText24</field>
+                <field type="Advanced Button : Scroll Text Style 16" editor_type="LINE">buttonScrollText</field>
+                <field type="Advanced Button : Effect Text Style 17" editor_type="LINE">button17Text</field>
+                <field type="Advanced Button : Hover Effect Text Style 17" editor_type="LINE">button17HText</field>
+                <field type="Advanced Button : Effect Text Style 18" editor_type="LINE">button18Text</field>
+                <field type="Advanced Button : Hover Effect Text Style 18" editor_type="LINE">button18HText</field>
+                <field type="Advanced Button : Link" editor_type="LINK" key_of="buttonLink">url</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-blockquote">
+            <conditions>
+                <condition key="widgetType">ecafe-blockquote</condition>
+            </conditions>
+            <fields>
+                <field type="Blockquote : Quote" editor_type="VISUAL">quote</field>
+                <field type="Blockquote : Author" editor_type="LINE">quoteAuthor</field>
+                <field type="Blockquote : Author Info" editor_type="LINE">quoteAuthorInfo</field>
+                <field type="Blockquote : Tweet Text" editor_type="LINE">tweetText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-business-hours">
+            <conditions>
+                <condition key="widgetType">ecafe-business-hours</condition>
+            </conditions>
+            <fields-in-item items_of="bhList">
+                <field type="Business Hours : First Text" editor_type="LINE">firstText</field>
+                <field type="Business Hours : Second Text" editor_type="LINE">secondText</field>
+            </fields-in-item>
+            <fields>
+                <field type="Business Hours : Title" editor_type="LINE">title</field>
+                <field type="Business Hours : Button Text" editor_type="LINE">buttonText</field>
+                <field type="Business Hours : Button Tel" editor_type="LINE">buttonTel</field>
+                <field type="Business Hours : Button Email" editor_type="LINE">buttonEmail</field>
+                <field type="Business Hours : Link" editor_type="LINK" key_of="buttonLink">url</field>
+            </fields>
+        </widget>
+         <widget name="ecafe-button">
+            <conditions>
+                <condition key="widgetType">ecafe-button</condition>
+            </conditions>
+			<fields>
+                <field type="Button : Button 1 Text" editor_type="LINE">buttonText</field>
+                <field type="Button : Button 1 Link" editor_type="LINK" key_of="buttonLink">url</field>
+                <field type="Button : Hover Text" editor_type="LINE">buttonHoverText</field>
+                <field type="Button : Seprator" editor_type="LINE">buttonSeprator</field>
+                <field type="Button : Button 2 Text" editor_type="LINE">buttonText2</field>                
+                <field type="Button : Button 2 Link" editor_type="LINK" key_of="buttonLink2">url</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-cfs-date">
+            <conditions>
+                <condition key="widgetType">ecafe-cfs-date</condition>
+            </conditions>
+            <fields>
+                <field type="CFS : Date Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="CFS : Date Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-cfs-hyperlink">
+            <conditions>
+                <condition key="widgetType">ecafe-cfs-hyperlink</condition>
+            </conditions>
+            <fields>
+                <field type="CFS : Hyperlink Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="CFS : Hyperlink Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-cfs-image">
+            <conditions>
+                <condition key="widgetType">ecafe-cfs-image</condition>
+            </conditions>
+            <fields>
+                <field type="CFS : Image Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="CFS : Image Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-cfs-text">
+            <conditions>
+                <condition key="widgetType">ecafe-cfs-text</condition>
+            </conditions>
+            <fields>
+                <field type="CFS : Text Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="CFS : Text Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-cfs-textarea">
+            <conditions>
+                <condition key="widgetType">ecafe-cfs-textarea</condition>
+            </conditions>
+            <fields>
+                <field type="CFS : Text Area Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="CFS : Text Area Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-cfs-wysiwyg">
+            <conditions>
+                <condition key="widgetType">ecafe-cfs-wysiwyg</condition>
+            </conditions>
+            <fields>
+                <field type="CFS : Wysiwyg Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="CFS : Wysiwyg Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-changelog">
+            <conditions>
+                <condition key="widgetType">ecafe-changelog</condition>
+            </conditions>
+            <fields-in-item items_of="clList">
+                 <field type="Changelog : Label" editor_type="LINE">clLabel</field>
+                 <field type="Changelog : Content" editor_type="VISUAL">clContent</field>
+            </fields-in-item>
+            <fields>
+                 <field type="Changelog : Title" editor_type="LINE">title</field>
+                  <field type="Changelog : Extra Text" editor_type="LINE">extraText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-chart">
+            <conditions>
+                <condition key="widgetType">ecafe-chart</condition>
+            </conditions>
+            <fields-in-item items_of="chartContent">
+                <field type="Chart : Label" editor_type="LINE">loopLabel</field>
+                <field type="Chart : Data" editor_type="AREA">loopData</field>
+            </fields-in-item>
+            <fields-in-item items_of="doughnutChartDatasets">
+                <field type="Doughnut Chart : Label" editor_type="LINE">doughnutLoopLabel</field>
+                <field type="Doughnut Chart : Data" editor_type="AREA">doughnutLoopData</field>
+            </fields-in-item>
+            <fields-in-item items_of="bubbleContent">
+                <field type="Bubble Chart : Label" editor_type="LINE">loopLabel</field>
+                <field type="Bubble Chart : Data" editor_type="AREA">bubbleValues</field>
+            </fields-in-item>
+            <fields>
+                <field type="Chart : Scale Label X" editor_type="LINE">scaleLabelXtext</field>
+                <field type="Chart : Scale Label Y" editor_type="LINE">scaleLabelYtext</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-circle-menu">
+            <conditions>
+                <condition key="widgetType">ecafe-circle-menu</condition>
+            </conditions>
+            <fields-in-item items_of="loopList">
+                <field type="Circle Menu : Loop Text" editor_type="LINE">loopSText</field>
+                <field type="Circle Menu : Loop Email Text" editor_type="LINE">linkTypeEmail</field>
+                <field type="Circle Menu : Loop Phone Text" editor_type="LINE">linkTypePhone</field>
+                <field type="Circle Menu : Loop Link" editor_type="LINK" key_of="linkTypeUrl">url</field>
+                <field type="Circle Menu : Loop Tooltip Text" editor_type="LINE">tooltipText</field>
+            </fields-in-item>
+            <fields>
+                <field type="Circle Menu : Main Text" editor_type="LINE">mainmenuSText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-copyright">
+            <conditions>
+                <condition key="widgetType">ecafe-copyright</condition>
+            </conditions>
+            <fields-in-item items_of="crLists">
+                <field type="Copyright : Text" editor_type="AREA">crText</field>
+            </fields-in-item>
+        </widget>
+        <widget name="ecafe-countdown">
+            <conditions>
+                <condition key="widgetType">ecafe-countdown</condition>
+            </conditions>
+			<fields>
+                <field type="Countdown : Days" editor_type="LINE">labelDays</field>
+                <field type="Countdown : Hours" editor_type="LINE">labelHours</field>
+                <field type="Countdown : Minutes" editor_type="LINE">labelMinutes</field>
+                <field type="Countdown : Seconds" editor_type="LINE">labelSeconds</field>
+                <field type="Countdown : Heading Title" editor_type="LINE">headingTitle</field>
+                <field type="Countdown : Description" editor_type="AREA">description</field>
+                <field type="Countdown : Expiry Message" editor_type="AREA">expireMsg</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-darkmode-styling">
+            <conditions>
+                <condition key="widgetType">ecafe-darkmode-styling</condition>
+            </conditions>
+			<fields>
+                <field type="Darkmode : Normal Text" editor_type="LINE">buttonText</field>
+                <field type="Darkmode : Dark Text" editor_type="LINE">buttonTextDark</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-dropcap">
+            <conditions>
+                <condition key="widgetType">ecafe-dropcap</condition>
+            </conditions>
+			<fields>
+                <field type="Dropcap : Backend Text" editor_type="LINE">contentSrcBackend</field>
+                <field type="Dropcap : Content" editor_type="AREA">contentSrc</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-dynamic-ticker">
+            <conditions>
+                <condition key="widgetType">ecafe-dynamic-ticker</condition>
+            </conditions>
+            <fields>
+                <field type="Dynamic Ticker : Label" editor_type="LINE">labelText</field>
+                <field type="Dynamic Ticker : No Post Text" editor_type="LINE">noPostText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-flipbox">
+            <conditions>
+                <condition key="widgetType">ecafe-flipbox</condition>
+            </conditions>
+            <fields>
+                <field type="Flipbox : Title" editor_type="LINE">flipboxTitle</field>
+                <field type="Flipbox : Sub Title" editor_type="LINE">flipboxSubTitle</field>
+                <field type="Flipbox : Description" editor_type="VISUAL">flipboxDesc</field>
+                <field type="Flipbox : Button Text" editor_type="LINE">buttonText</field>
+                <field type="Flipbox : Link" editor_type="LINK" key_of="buttonLink">url</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-flipbox-grid">
+            <conditions>
+                <condition key="widgetType">ecafe-flipbox-grid</condition>
+            </conditions>
+            <fields-in-item items_of="loopList">
+                <field type="Flipbox Grid : Title" editor_type="LINE">flipboxTitle</field>
+                <field type="Flipbox Grid : Sub Title" editor_type="LINE">flipboxSubTitle</field>
+                <field type="Flipbox Grid : Description" editor_type="VISUAL">flipboxDesc</field>
+                <field type="Flipbox Grid : Button" editor_type="LINE">buttonText</field>
+                <field type="Flipbox Grid : Button Link" editor_type="LINK" key_of="buttonLink">url</field>
+            </fields-in-item>
+        </widget>
+        <widget name="ecafe-flipbox-slider">
+            <conditions>
+                <condition key="widgetType">ecafe-flipbox-slider</condition>
+            </conditions>
+            <fields-in-item items_of="loopList">
+                <field type="Flipbox Slider : Title" editor_type="LINE">flipboxTitle</field>
+                <field type="Flipbox Slider : Sub Title" editor_type="LINE">flipboxSubTitle</field>
+                <field type="Flipbox Slider : Description" editor_type="VISUAL">flipboxDesc</field>
+                <field type="Flipbox Slider : Button" editor_type="LINE">buttonText</field>
+                <field type="Flipbox Slider : Button Link" editor_type="LINK" key_of="buttonLink">url</field>
+            </fields-in-item>
+        </widget>
+        <widget name="ecafe-googlemap-embed">
+            <conditions>
+                <condition key="widgetType">ecafe-googlemap-embed</condition>
+            </conditions>
+			<fields>
+                <field type="Google Map Embed : Location" editor_type="LINE">location</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-grid-custom-listing">
+            <conditions>
+                <condition key="widgetType">ecafe-grid-custom-listing</condition>
+            </conditions>
+            <fields-in-item items_of="loopList">
+                <field type="Grid Custom Listing : Title" editor_type="LINE">loopSText</field>
+                <field type="Grid Custom Listing : Content" editor_type="LINE">iaContent</field>
+                <field type="Grid Custom Listing : Button" editor_type="LINE">iaButtonText</field>
+                <field type="Grid Custom Listing : Button Link" editor_type="LINK" key_of="iaButtonLink">url</field>
+            </fields-in-item>
+        </widget>
+        <widget name="ecafe-grid-post-listing">
+            <conditions>
+                <condition key="widgetType">ecafe-grid-post-listing</condition>
+            </conditions>
+			<fields>
+                <field type="Grid Post Listing : Prefix User Meta" editor_type="LINE">prefixTextPostUserMeta</field>
+                <field type="Grid Post Listing : Read Button" editor_type="LINE">readButtonText</field>
+                <field type="Grid Post Listing : All Filter" editor_type="LINE">allFilterText</field>
+                <field type="Grid Post Listing : Paginate Next" editor_type="LINE">paginateNext</field>
+                <field type="Grid Post Listing : Paginate Previous" editor_type="LINE">paginatePrev</field>
+                <field type="Grid Post Listing : Load More Button" editor_type="LINE">loadMoreBtnText</field>
+                <field type="Grid Post Listing : Loading" editor_type="LINE">loadingMoreText</field>
+                <field type="Grid Post Listing : Loaded" editor_type="LINE">loadedPostsText</field>
+                <field type="Grid Post Listing : No Post" editor_type="LINE">noPostText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-hover-background">
+            <conditions>
+                <condition key="widgetType">ecafe-hover-background</condition>
+            </conditions>
+            <fields-in-item items_of="hbItems">
+                <field type="Hover Background : Title" editor_type="LINE">hbTitle</field>
+                <field type="Hover Background : Title Link" editor_type="LINK" key_of="hbTitleLink">url</field>
+                <field type="Hover Background : Content" editor_type="VISUAL">hbContent</field>
+                <field type="Hover Background : Button" editor_type="LINE">hbButtonText</field>
+                <field type="Hover Background : Button Link" editor_type="LINK" key_of="hbButtonLink">url</field>
+            </fields-in-item>
+        </widget>
+        <widget name="ecafe-image-accordion">
+            <conditions>
+                <condition key="widgetType">ecafe-image-accordion</condition>
+            </conditions>
+            <fields-in-item items_of="iaItems">
+                <field type="Image Accordion : Title" editor_type="LINE">iaTitle</field>
+                <field type="Image Accordion : Content" editor_type="VISUAL">iaContent</field>
+                <field type="Image Accordion : Button" editor_type="LINE">iaButtonText</field>
+                <field type="Image Accordion : Button Link" editor_type="LINK" key_of="iaButtonLink">url</field>
+            </fields-in-item>
+        </widget>
+        <widget name="ecafe-image-hover-effect">
+            <conditions>
+                <condition key="widgetType">ecafe-image-hover-effect</condition>
+            </conditions>
+			<fields>
+                <field type="Image Hover Effect : Title" editor_type="LINE">headingTitle</field>
+                <field type="Image Hover Effect : Desciption" editor_type="VISUAL">descriptionText</field>
+                <field type="Image Hover Effect : Button 1" editor_type="LINE">buttonText1</field>
+                <field type="Image Hover Effect : Button 1 Link" editor_type="LINK" key_of="buttonUrl1">url</field>
+                <field type="Image Hover Effect : Button 2" editor_type="LINE">buttonText2</field>
+                <field type="Image Hover Effect : Button 2 Link" editor_type="LINK" key_of="buttonUrl2">url</field>
+                <field type="Image Hover Effect : Button 3" editor_type="LINE">buttonText3</field>
+                <field type="Image Hover Effect : Button 3 Link" editor_type="LINK" key_of="buttonUrl3">url</field>
+                <field type="Image Hover Effect : Image Link" editor_type="LINK" key_of="aiheeImageLink">url</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-infobox">
+            <conditions>
+                <condition key="widgetType">ecafe-infobox</condition>
+            </conditions>
+			<fields>
+                <field type="Infobox : Text" editor_type="LINE">textSelect</field>
+                <field type="Infobox : Title" editor_type="LINE">infoTitle</field>
+                <field type="Infobox : Description" editor_type="VISUAL">infoDesc</field>
+                <field type="Infobox : Button" editor_type="LINE">buttonText</field>
+                <field type="Infobox : Button Link" editor_type="LINK" key_of="buttonLink">url</field>
+                <field type="Infobox : Pin" editor_type="LINE">pinText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-infobox-grid">
+            <conditions>
+                <condition key="widgetType">ecafe-infobox-grid</condition>
+            </conditions>
+            <fields-in-item items_of="loopList">
+                <field type="Infobox Grid : Text" editor_type="LINE">textSelect</field>
+                <field type="Infobox Grid : Title" editor_type="LINE">infoTitle</field>                
+                <field type="Infobox Grid : Description" editor_type="VISUAL">infoDesc</field>
+                <field type="Infobox Grid : Button" editor_type="LINE">buttonText</field>
+                <field type="Infobox Grid : Button Link" editor_type="LINK" key_of="buttonLink">url</field>
+                <field type="Infobox Grid : Pin" editor_type="LINE">pinText</field>
+            </fields-in-item>
+        </widget>
+        <widget name="ecafe-infobox-slider">
+            <conditions>
+                <condition key="widgetType">ecafe-infobox-slider</condition>
+            </conditions>
+            <fields-in-item items_of="loopList">
+                <field type="Infobox Grid : Text" editor_type="LINE">textSelect</field>
+                <field type="Infobox Grid : Title" editor_type="LINE">infoTitle</field>                
+                <field type="Infobox Grid : Description" editor_type="VISUAL">infoDesc</field>
+                <field type="Infobox Grid : Button" editor_type="LINE">buttonText</field>
+                <field type="Infobox Grid : Button Link" editor_type="LINK" key_of="buttonLink">url</field>
+                <field type="Infobox Grid : Pin" editor_type="LINE">pinText</field>
+            </fields-in-item>
+        </widget>
+		<widget name="ecafe-jetengine-date">
+            <conditions>
+                <condition key="widgetType">ecafe-jetengine-date</condition>
+            </conditions>
+            <fields>
+                <field type="JetEngine : Date Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="JetEngine : Date Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-jetengine-datetime">
+            <conditions>
+                <condition key="widgetType">ecafe-jetengine-datetime</condition>
+            </conditions>
+            <fields>
+                <field type="JetEngine : Date Time Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="JetEngine : Date Time Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-jetengine-media">
+            <conditions>
+                <condition key="widgetType">ecafe-jetengine-media</condition>
+            </conditions>
+            <fields>
+                <field type="JetEngine : Media Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="JetEngine : Media Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-jetengine-number">
+            <conditions>
+                <condition key="widgetType">ecafe-jetengine-number</condition>
+            </conditions>
+            <fields>
+                <field type="JetEngine : Number Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="JetEngine : Number Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-jetengine-text">
+            <conditions>
+                <condition key="widgetType">ecafe-jetengine-text</condition>
+            </conditions>
+            <fields>
+                <field type="JetEngine : Text Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="JetEngine : Text Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-jetengine-textarea">
+            <conditions>
+                <condition key="widgetType">ecafe-jetengine-textarea</condition>
+            </conditions>
+            <fields>
+                <field type="JetEngine : Text Area Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="JetEngine : Text Area Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-jetengine-time">
+            <conditions>
+                <condition key="widgetType">ecafe-jetengine-time</condition>
+            </conditions>
+            <fields>
+                <field type="JetEngine : Time Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="JetEngine : Time Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-jetengine-wysiwyg">
+            <conditions>
+                <condition key="widgetType">ecafe-jetengine-wysiwyg</condition>
+            </conditions>
+            <fields>
+                <field type="JetEngine : Wysiwyg Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="JetEngine : Wysiwyg Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-layer-image">
+            <conditions>
+                <condition key="widgetType">ecafe-layer-image</condition>
+            </conditions>
+             <fields-in-item items_of="imageCollection">
+                <field type="Layer Image : Link" editor_type="LINK" key_of="imageLink">url</field>
+            </fields-in-item>
+        </widget>
+        <widget name="ecafe-lottie">
+            <conditions>
+                <condition key="widgetType">ecafe-lottie</condition>
+            </conditions>
+			<fields>
+                <field type="Lottie : Heading" editor_type="LINE">heading_text</field>
+                <field type="Lottie : Title" editor_type="LINE">title_text</field>
+                <field type="Lottie : Description" editor_type="VISUAL">description_text</field>
+                <field type="Lottie : Link" editor_type="LINK" key_of="la_link_url">url</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-mailchimp">
+            <conditions>
+                <condition key="widgetType">ecafe-mailchimp</condition>
+            </conditions>
+            <fields>
+                <field type="Mailchimp : Email Placeholder" editor_type="LINE">emailPlaceholder</field>
+                <field type="Mailchimp : Button Text" editor_type="LINE">buttonText</field>
+                <field type="Mailchimp : Loading Message" editor_type="LINE">loadingMessage</field>
+                <field type="Mailchimp : Not Verify" editor_type="LINE">notVerify</field>
+                <field type="Mailchimp : Incorrect Email" editor_type="LINE">incorrectEmail</field>
+                <field type="Mailchimp : Success Message" editor_type="LINE">successMessage</field>
+                <field type="Mailchimp : Double Opt-In" editor_type="LINE">doubleOptInMessage</field>
+                <field type="Mailchimp :  Link" editor_type="LINK" key_of="redirectPageUrl">url</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-marketing-link">
+            <conditions>
+                <condition key="widgetType">ecafe-marketing-link</condition>
+            </conditions>
+            <fields-in-item items_of="mLLinkList">
+                <field type="Marketing Link : Label" editor_type="LINE">mLLinkLabel</field>
+                <field type="Marketing Link : Link" editor_type="LINK" key_of="mLLink">url</field>
+            </fields-in-item>
+            <fields>
+                <field type="Marketing Link : Main Text" editor_type="LINE">mLMainText</field>
+                <field type="Marketing Link : Label" editor_type="LINE">mLLinkLabel</field>
+                <field type="Marketing Link : Main Link" editor_type="LINK" key_of="mLMainLink">url</field>
+                <field type="Marketing Link : Link" editor_type="LINK" key_of="mlTypeD">url</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-metabox-date">
+            <conditions>
+                <condition key="widgetType">ecafe-metabox-date</condition>
+            </conditions>
+            <fields>
+                <field type="Metabox : Date Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Metabox : Date Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-metabox-datetime">
+            <conditions>
+                <condition key="widgetType">ecafe-metabox-datetime</condition>
+            </conditions>
+            <fields>
+                <field type="Metabox : Date Time Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Metabox : Date Time Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-metabox-email">
+            <conditions>
+                <condition key="widgetType">ecafe-metabox-email</condition>
+            </conditions>
+            <fields>
+                <field type="Metabox : Email Text" editor_type="LINE">metaboxTextStatic</field>
+				<field type="Metabox : Email Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Metabox : Email Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-metabox-imageadvanced">
+            <conditions>
+                <condition key="widgetType">ecafe-metabox-imageadvanced</condition>
+            </conditions>
+            <fields>
+                <field type="Metabox : Image Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Metabox : Image Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-metabox-number">
+            <conditions>
+                <condition key="widgetType">ecafe-metabox-number</condition>
+            </conditions>
+            <fields>
+                <field type="Metabox : Number Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Metabox : Number Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-metabox-text">
+            <conditions>
+                <condition key="widgetType">ecafe-metabox-text</condition>
+            </conditions>
+            <fields>
+                <field type="Metabox : Text Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Metabox : Text Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-metabox-textarea">
+            <conditions>
+                <condition key="widgetType">ecafe-metabox-textarea</condition>
+            </conditions>
+            <fields>
+                <field type="Metabox : Text Area Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Metabox : Text Area Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-metabox-time">
+            <conditions>
+                <condition key="widgetType">ecafe-metabox-time</condition>
+            </conditions>
+            <fields>
+                <field type="Metabox : Time Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Metabox : Time Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-metabox-wysiwyg">
+            <conditions>
+                <condition key="widgetType">ecafe-metabox-wysiwyg</condition>
+            </conditions>
+            <fields>
+                <field type="Metabox : Wysiwyg Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Metabox : Wysiwyg Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-metabox-url">
+            <conditions>
+                <condition key="widgetType">ecafe-metabox-url</condition>
+            </conditions>
+            <fields>
+                <field type="Metabox : Url Text" editor_type="LINE">metaboxTextStatic</field>
+				<field type="Metabox : Url Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Metabox : Url Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-pods-currency">
+            <conditions>
+                <condition key="widgetType">ecafe-pods-currency</condition>
+            </conditions>
+            <fields>
+                <field type="Pods : Currency Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Pods : Currency Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-pods-date">
+            <conditions>
+                <condition key="widgetType">ecafe-pods-date</condition>
+            </conditions>
+            <fields>
+                <field type="Pods : Date Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Pods : Date Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-pods-date-time">
+            <conditions>
+                <condition key="widgetType">ecafe-pods-date-time</condition>
+            </conditions>
+            <fields>
+                <field type="Pods : Date Time Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Pods : Date Time Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-pods-email">
+            <conditions>
+                <condition key="widgetType">ecafe-pods-email</condition>
+            </conditions>
+            <fields>
+                <field type="Pods : Email Text" editor_type="LINE">podsTextStatic</field>
+				<field type="Metabox : Email Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Metabox : Email Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-pods-image">
+            <conditions>
+                <condition key="widgetType">ecafe-pods-image</condition>
+            </conditions>
+            <fields>
+                <field type="Pods : Image Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Pods : Image Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-pods-phone">
+            <conditions>
+                <condition key="widgetType">ecafe-pods-phone</condition>
+            </conditions>
+            <fields>
+                <field type="Pods : Phone Text" editor_type="LINE">toolsetTextStatic</field>
+				<field type="Metabox : Phone Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Metabox : Phone Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-pods-plain-number">
+            <conditions>
+                <condition key="widgetType">ecafe-pods-plain-number</condition>
+            </conditions>
+            <fields>
+                <field type="Pods : Plain Number Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Pods : Plain Number Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-pods-plain-paragraph-text">
+            <conditions>
+                <condition key="widgetType">ecafe-pods-plain-paragraph-text</condition>
+            </conditions>
+            <fields>
+                <field type="Pods : Plain Paragraph Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Pods : Plain Paragraph Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-pods-plaintext">
+            <conditions>
+                <condition key="widgetType">ecafe-pods-plaintext</condition>
+            </conditions>
+            <fields>
+                <field type="Pods : Plain Text Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Pods : Plain Text Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-pods-time">
+            <conditions>
+                <condition key="widgetType">ecafe-pods-time</condition>
+            </conditions>
+            <fields>
+                <field type="Pods : Time Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Pods : Time Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-pods-website">
+            <conditions>
+                <condition key="widgetType">ecafe-pods-website</condition>
+            </conditions>
+            <fields>
+                <field type="Pods : Website Text" editor_type="LINE">podsTextStatic</field>
+				<field type="Metabox : Website Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Metabox : Website Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-pods-wysywyg">
+            <conditions>
+                <condition key="widgetType">ecafe-pods-wysywyg</condition>
+            </conditions>
+            <fields>
+                <field type="Pods : Wysywyg Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Pods : Wysywyg Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-post-title">
+            <conditions>
+                <condition key="widgetType">ecafe-post-title</condition>
+            </conditions>
+            <fields>
+                <field type="Post Title : After Title" editor_type="LINE">titleAfter</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-post-meta">
+            <conditions>
+                <condition key="widgetType">ecafe-post-meta</condition>
+            </conditions>
+            <fields-in-item items_of="metaGetList">
+                <field type="POST META : Text" editor_type="LINE">metaText</field>
+                <field type="POST META : Seprator" editor_type="LINE">metaGetTaxonomySep</field>
+                <field type="POST META : No Comments" editor_type="LINE">metaGetc1</field>
+                <field type="POST META : 1 Comments" editor_type="LINE">metaGetc2</field>
+                <field type="POST META : Multi Comments" editor_type="LINE">metaGetc3</field>
+            </fields-in-item>
+        </widget>
+        <widget name="ecafe-post-authorinfo">
+            <conditions>
+                <condition key="widgetType">ecafe-post-authorinfo</condition>
+            </conditions>
+            <fields>
+                <field type="Post Author : Prefix Text" editor_type="LINE">aRolePrefix</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-post-comment">
+            <conditions>
+                <condition key="widgetType">ecafe-post-comment</condition>
+            </conditions>
+            <fields>
+                <field type="Post COMMENT : Heading Title" editor_type="LINE">titleReply</field>
+                <field type="Post COMMENT : Comment Placerholder" editor_type="LINE">commentPlacerholder</field>
+                <field type="Post COMMENT : Comment Before Text" editor_type="LINE">commentBeforeText</field>
+                <field type="Post COMMENT : Comment After Text" editor_type="LINE">commentAfterText</field>
+                <field type="Post COMMENT : Button Text" editor_type="LINE">labelSubmit</field>
+                <field type="Post COMMENT : Leave Reply Text" editor_type="LINE">titleReplyTo</field>
+                <field type="Post COMMENT : Cancel Reply Text" editor_type="LINE">CancelReplyText</field>
+                <field type="Post COMMENT : Comment Text" editor_type="LINE">commentText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-post-navigation">
+            <conditions>
+                <condition key="widgetType">ecafe-post-navigation</condition>
+            </conditions>
+            <fields>
+                <field type="Post NAVIGATION : Previous" editor_type="LINE">prevText</field>
+                <field type="Post NAVIGATION : Next" editor_type="LINE">nextText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-pricing-menu">
+            <conditions>
+                <condition key="widgetType">ecafe-pricing-menu</condition>
+            </conditions>
+            <fields>
+                <field type="Pricing Menu : Title" editor_type="LINE">title</field>
+                <field type="Pricing Menu : Title Link" editor_type="LINK" key_of="TitleLink">url</field>
+                <field type="Pricing Menu : Description" editor_type="AREA">description</field>
+                <field type="Pricing Menu : Price" editor_type="LINE">price</field>
+                <field type="Pricing Menu : Pin" editor_type="LINE">pin</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-pricing-table">
+            <conditions>
+                <condition key="widgetType">ecafe-pricing-table</condition>
+            </conditions>
+             <fields-in-item items_of="listsGet">
+                <field type="Pricing Table : List Text" editor_type="LINE">listsText</field>
+            </fields-in-item>
+            <fields>
+                <field type="Pricing Table : Title" editor_type="LINE">titleS</field>
+                <field type="Pricing Table : Title Link" editor_type="LINK" key_of="TitleSLink">url</field>
+                <field type="Pricing Table : Description" editor_type="VISUAL">descriptionS</field>
+                <field type="Pricing Table : Content Text" editor_type="VISUAL">contentEditor</field>
+                <field type="Pricing Table : Price Sign" editor_type="LINE">priceSign</field>
+                <field type="Pricing Table : Price Amount" editor_type="LINE">priceAmount</field>
+                <field type="Pricing Table : Price After Text" editor_type="LINE">priceAfterText</field>
+                <field type="Pricing Table : Previous Price" editor_type="LINE">pricePrevious</field>
+                <field type="Pricing Table : Button Text" editor_type="LINE">buttonText</field>
+                <field type="Pricing Table : Button Link" editor_type="LINK" key_of="buttonLink">url</field>
+                <field type="Pricing Table : Ribbon Text" editor_type="LINE">ribbonText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-service-lists">
+            <conditions>
+                <condition key="widgetType">ecafe-service-lists</condition>
+            </conditions>
+            <fields-in-item items_of="slItems">
+                <field type="Service Lists : Title" editor_type="LINE">slTitle</field>
+                <field type="Service Lists : Link" editor_type="LINK" key_of="slTitleLink">url</field>
+            </fields-in-item>
+            <fields>
+                <field type="Service Lists : Heading" editor_type="LINE">slTitle</field>
+                <field type="Service Lists : Heading Link" editor_type="LINK" key_of="slTitleTagLink">url</field>
+                <field type="Service Lists : Content" editor_type="VISUAL">slContent</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-slide-custom-listing">
+            <conditions>
+                <condition key="widgetType">ecafe-slide-custom-listing</condition>
+            </conditions>
+            <fields-in-item items_of="loopList">
+                <field type="Slide Custom Listing : Title" editor_type="LINE">loopSText</field>
+                <field type="Slide Custom Listing : Content" editor_type="LINE">iaContent</field>
+                <field type="Slide Custom Listing : Button" editor_type="LINE">iaButtonText</field>
+                <field type="Slide Custom Listing : Button Link" editor_type="LINK" key_of="iaButtonLink">url</field>
+            </fields-in-item>
+        </widget>
+        <widget name="ecafe-slide-post-listing">
+            <conditions>
+                <condition key="widgetType">ecafe-slide-post-listing</condition>
+            </conditions>
+            <fields>
+                <field type="Slide Post Listing : Prefix Text User" editor_type="LINE">prefixTextPostUserMeta</field>
+                <field type="Slide Post Listing : Button Text" editor_type="LINE">readButtonText</field>
+                <field type="Slide Post Listing : No Post" editor_type="LINE">noPostText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-steps">
+            <conditions>
+                <condition key="widgetType">ecafe-steps</condition>
+            </conditions>
+             <fields-in-item items_of="stepList">
+                <field type="Steps : Text" editor_type="LINE">textSelect</field>
+                <field type="Steps : Title" editor_type="LINE">titleS</field>
+                <field type="Steps : Description" editor_type="VISUAL">descriptionS</field>
+                <field type="Steps : Button" editor_type="LINE">buttonText</field>
+                <field type="Steps : Button Link" editor_type="LINK" key_of="buttonLink">url</field>
+                <field type="Steps : Pin" editor_type="LINE">pinS</field>
+            </fields-in-item>
+        </widget>
+        <widget name="ecafe-social-icons">
+            <conditions>
+                <condition key="widgetType">ecafe-social-icons</condition>
+            </conditions>
+            <fields-in-item items_of="socIconList">
+                <field type="Social Icons : Label" editor_type="LINE">socIconLabel</field>
+                <field type="Social Icons : Link" editor_type="LINK" key_of="socIconLink">url</field>
+                <field type="Social Icons : Tel" editor_type="LINE">socIconTel</field>
+                <field type="Social Icons : Email" editor_type="LINE">socIconEmail</field>
+            </fields-in-item>
+        </widget>
+         <widget name="ecafe-tabs">
+            <conditions>
+                <condition key="widgetType">ecafe-tabs</condition>
+            </conditions>
+            <fields-in-item items_of="tabsItems">
+                <field type="Tabs : Title" editor_type="LINE">tabTitle</field>
+                <field type="Tabs : Content" editor_type="VISUAL">tabContent</field>
+            </fields-in-item>
+        </widget>
+        <widget name="ecafe-teammember">
+            <conditions>
+                <condition key="widgetType">ecafe-teammember</condition>
+            </conditions>
+            <fields-in-item items_of="rSocialTabs">
+                <field type="Team Member : Tel" editor_type="LINE">rSociallinkTel</field>
+                <field type="Team Member : Email" editor_type="LINE">rSociallinkEmail</field>
+                <field type="Team Member : Link" editor_type="LINK" key_of="rSociallinkLink">url</field>
+            </fields-in-item>
+            <fields>
+                <field type="Team Member : Title" editor_type="LINE">teammemberTitle</field>
+                <field type="Team Member : Sub Title" editor_type="LINE">teammemberSubTitle</field>
+                <field type="Team Member : Description" editor_type="VISUAL">teammemberDesc</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-teammember-grid">
+            <conditions>
+                <condition key="widgetType">ecafe-teammember-grid</condition>
+            </conditions>
+            <fields-in-item items_of="loopList">
+                <field type="Team Member Grid : Title" editor_type="LINE">teammemberTitle</field>
+                <field type="Team Member Grid : Sub Title" editor_type="LINE">teammemberSubTitle</field>
+                <field type="Team Member Grid : Description" editor_type="VISUAL">teammemberDesc</field>
+                <field type="Team Member Grid : Link 1" editor_type="LINK" key_of="rSociallinkLink1">url</field>
+                <field type="Team Member Grid : Tel 1" editor_type="LINE">rSociallinkTel1</field>
+                <field type="Team Member Grid : Email 1" editor_type="LINE">rSociallinkEmail1</field>
+                <field type="Team Member Grid : Link 2" editor_type="LINK" key_of="rSociallinkLink2">url</field>
+                <field type="Team Member Grid : Tel 2" editor_type="LINE">rSociallinkTel2</field>
+                <field type="Team Member Grid : Email 2" editor_type="LINE">rSociallinkEmail2</field>
+                <field type="Team Member Grid : Link 3" editor_type="LINK" key_of="rSociallinkLink3">url</field>
+                <field type="Team Member Grid : Tel 3" editor_type="LINE">rSociallinkTel3</field>
+                <field type="Team Member Grid : Email 3" editor_type="LINE">rSociallinkEmail3</field>
+            </fields-in-item>
+        </widget>
+        <widget name="ecafe-teammember-slider">
+            <conditions>
+                <condition key="widgetType">ecafe-teammember-slider</condition>
+            </conditions>
+            <fields-in-item items_of="loopList">
+                <field type="Team Member Slider : Title" editor_type="LINE">teammemberTitle</field>
+                <field type="Team Member Slider : Sub Title" editor_type="LINE">teammemberSubTitle</field>
+                <field type="Team Member Slider : Description" editor_type="VISUAL">teammemberDesc</field>
+                <field type="Team Member Slider : Link 1" editor_type="LINK" key_of="rSociallinkLink1">url</field>
+                <field type="Team Member Slider : Tel 1" editor_type="LINE">rSociallinkTel1</field>
+                <field type="Team Member Slider : Email 1" editor_type="LINE">rSociallinkEmail1</field>
+                <field type="Team Member Slider : Link 2" editor_type="LINK" key_of="rSociallinkLink2">url</field>
+                <field type="Team Member Slider : Tel 2" editor_type="LINE">rSociallinkTel2</field>
+                <field type="Team Member Slider : Email 2" editor_type="LINE">rSociallinkEmail2</field>
+                <field type="Team Member Slider : Link 3" editor_type="LINK" key_of="rSociallinkLink3">url</field>
+                <field type="Team Member Slider : Tel 3" editor_type="LINE">rSociallinkTel3</field>
+                <field type="Team Member Slider : Email 3" editor_type="LINE">rSociallinkEmail3</field>
+            </fields-in-item>
+        </widget>
+        <widget name="ecafe-testimonial">
+            <conditions>
+                <condition key="widgetType">ecafe-testimonial</condition>
+            </conditions>
+            <fields>
+                <field type="Testimonial : Title" editor_type="LINE">testimonialTitle</field>
+                <field type="Testimonial : Sub Title" editor_type="LINE">testimonialSubTitle</field>
+                <field type="Testimonial : Description" editor_type="VISUAL">testimonialDesc</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-testimonial-grid">
+            <conditions>
+                <condition key="widgetType">ecafe-testimonial-grid</condition>
+            </conditions>
+            <fields-in-item items_of="loopList">
+                <field type="Testimonial Grid : Title" editor_type="LINE">testimonialTitle</field>
+                <field type="Testimonial Grid : Sub Title" editor_type="LINE">testimonialSubTitle</field>
+                <field type="Testimonial Grid : Description" editor_type="VISUAL">testimonialDesc</field>
+            </fields-in-item>
+        </widget>
+        <widget name="ecafe-testimonial-slider">
+            <conditions>
+                <condition key="widgetType">ecafe-testimonial-slider</condition>
+            </conditions>
+            <fields-in-item items_of="loopList">
+                <field type="Testimonial Slider : Title" editor_type="LINE">testimonialTitle</field>
+                <field type="Testimonial Slider : Sub Title" editor_type="LINE">testimonialSubTitle</field>
+                <field type="Testimonial Slider : Description" editor_type="VISUAL">testimonialDesc</field>
+            </fields-in-item>
+        </widget>
+        <widget name="ecafe-text-background">
+            <conditions>
+                <condition key="widgetType">ecafe-text-background</condition>
+            </conditions>
+			<fields>
+                <field type="Text Background : Title" editor_type="LINE">Title</field>
+                <field type="Text Background : Link" editor_type="LINK" key_of="TitleLink">url</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-title">
+            <conditions>
+                <condition key="widgetType">ecafe-title</condition>
+            </conditions>
+            <fields>
+                <field type="Title : Title" editor_type="LINE">Title</field>
+                <field type="Title : Link" editor_type="LINK" key_of="TitleLink">url</field>
+                <field type="Title : Sub Title" editor_type="LINE">SubTitle</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-toolset-date">
+            <conditions>
+                <condition key="widgetType">ecafe-toolset-date</condition>
+            </conditions>
+            <fields>
+                <field type="Toolset : Date Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Toolset : Date Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-toolset-email">
+            <conditions>
+                <condition key="widgetType">ecafe-toolset-email</condition>
+            </conditions>
+            <fields>
+                <field type="Toolset : Email Text" editor_type="LINE">toolsetTextStatic</field>
+				<field type="Toolset : Email Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Toolset : Email Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-toolset-image">
+            <conditions>
+                <condition key="widgetType">ecafe-toolset-image</condition>
+            </conditions>
+            <fields>
+                <field type="Toolset : Image Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Toolset : Image Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-toolset-multiple-lines">
+            <conditions>
+                <condition key="widgetType">ecafe-toolset-multiple-lines</condition>
+            </conditions>
+            <fields>
+                <field type="Toolset : Multiple Lines Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Toolset : Multiple Lines Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-toolset-number">
+            <conditions>
+                <condition key="widgetType">ecafe-toolset-number</condition>
+            </conditions>
+            <fields>
+                <field type="Toolset : Number Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Toolset : Number Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-toolset-phone">
+            <conditions>
+                <condition key="widgetType">ecafe-toolset-phone</condition>
+            </conditions>
+            <fields>
+                <field type="Toolset : Phone Text" editor_type="LINE">toolsetTextStatic</field>
+				<field type="Toolset : Phone Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Toolset : Phone Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-toolset-single-line">
+            <conditions>
+                <condition key="widgetType">ecafe-toolset-single-line</condition>
+            </conditions>
+            <fields>
+                <field type="Toolset : Single Line Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Toolset : Single Line Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-toolset-skype">
+            <conditions>
+                <condition key="widgetType">ecafe-toolset-skype</condition>
+            </conditions>
+            <fields>
+                <field type="Toolset : Skype Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Toolset : Skype Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-toolset-wysiwyg">
+            <conditions>
+                <condition key="widgetType">ecafe-toolset-wysiwyg</condition>
+            </conditions>
+            <fields>
+                <field type="Toolset : Wysiwyg Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Toolset : Wysiwyg Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-toolset-url">
+            <conditions>
+                <condition key="widgetType">ecafe-toolset-url</condition>
+            </conditions>
+            <fields>
+                <field type="Toolset : URL Text" editor_type="LINE">toolsetTextStatic</field>
+				<field type="Toolset : URL Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="Toolset : URL Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-wck-currency-select">
+            <conditions>
+                <condition key="widgetType">ecafe-wck-currency-select</condition>
+            </conditions>
+            <fields>
+                <field type="WCK : Currency Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="WCK : Currency Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-wck-number">
+            <conditions>
+                <condition key="widgetType">ecafe-wck-number</condition>
+            </conditions>
+            <fields>
+                <field type="WCK : Number Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="WCK : Number Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-wck-phone">
+            <conditions>
+                <condition key="widgetType">ecafe-wck-phone</condition>
+            </conditions>
+            <fields>
+                <field type="WCK : Phone Text" editor_type="LINE">wckTextStatic</field>
+				<field type="WCK : Phone Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="WCK : Phone Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-wck-text">
+            <conditions>
+                <condition key="widgetType">ecafe-wck-text</condition>
+            </conditions>
+            <fields>
+                <field type="WCK : Text Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="WCK : Text Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-wck-textarea">
+            <conditions>
+                <condition key="widgetType">ecafe-wck-textarea</condition>
+            </conditions>
+            <fields>
+                <field type="WCK : Text Area Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="WCK : Text Area Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-wck-timepicker">
+            <conditions>
+                <condition key="widgetType">ecafe-wck-timepicker</condition>
+            </conditions>
+            <fields>
+                <field type="WCK : Timepicker Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="WCK : Timepicker Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-wck-upload-image">
+            <conditions>
+                <condition key="widgetType">ecafe-wck-upload-image</condition>
+            </conditions>
+            <fields>
+                <field type="WCK : Image Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="WCK : Image Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+		<widget name="ecafe-wck-wysiwyg-editor">
+            <conditions>
+                <condition key="widgetType">ecafe-wck-wysiwyg-editor</condition>
+            </conditions>
+            <fields>
+                <field type="WCK : Wysiwyg Prefix Text" editor_type="LINE">ecPrefixText</field>
+                <field type="WCK : Wysiwyg Postfix Text" editor_type="LINE">ecPostfixText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-whatsapp">
+            <conditions>
+                <condition key="widgetType">ecafe-whatsapp</condition>
+            </conditions>
+            <fields>
+                <field type="Whatsapp : Label" editor_type="AREA">wpLabel</field>
+                <field type="Whatsapp : Display Message" editor_type="AREA">wpDislayMsg</field>
+                <field type="Whatsapp : Placeholder" editor_type="AREA">wpPlaceholder</field>
+                <field type="Whatsapp : Number" editor_type="AREA">wpNumber</field>
+                <field type="Whatsapp : Text" editor_type="AREA">wpCbText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-woocommerce-attribute">
+            <conditions>
+                <condition key="widgetType">ecafe-woocommerce-attribute</condition>
+            </conditions>
+            <fields>
+                <field type="Woo Attribute : SKU Text" editor_type="LINE">skuText</field>
+                <field type="Woo Attribute : Category Text" editor_type="LINE">categoryText</field>
+                <field type="Woo Attribute : Tag Text" editor_type="LINE">tagText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-woocommerce-badge">
+            <conditions>
+                <condition key="widgetType">ecafe-woocommerce-badge</condition>
+            </conditions>
+            <fields>
+                <field type="Woo Badge : Sale Text" editor_type="LINE">ecBadgeSale</field>
+                <field type="Woo Badge : Out of Stock Text" editor_type="LINE">ecBadgeOOS</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-woocommerce-navigation">
+            <conditions>
+                <condition key="widgetType">ecafe-woocommerce-navigation</condition>
+            </conditions>
+            <fields>
+                <field type="Woo Navigation : Previous Text" editor_type="LINE">prevText</field>
+                <field type="Woo Navigation : Next Text" editor_type="LINE">nextText</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-woocommerce-price">
+            <conditions>
+                <condition key="widgetType">ecafe-woocommerce-price</condition>
+            </conditions>
+            <fields>
+                <field type="Woo Price : Prefix Text" editor_type="LINE">ecPricePrefix</field>
+                <field type="Woo Price : Postfix Text" editor_type="LINE">ecPricePostfix</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-woocommerce-rating">
+            <conditions>
+                <condition key="widgetType">ecafe-woocommerce-rating</condition>
+            </conditions>
+            <fields>
+                <field type="Woo Rating : Customer Reviews Text" editor_type="LINE">ecRatingCR</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-woocommerce-sold-info">
+            <conditions>
+                <condition key="widgetType">ecafe-woocommerce-sold-info</condition>
+            </conditions>
+            <fields>
+                <field type="Woo Sold : Prefix Text" editor_type="LINE">soldPrefix</field>
+                <field type="Woo Sold : Postfix Text" editor_type="LINE">soldPostfix</field>
+            </fields>
+        </widget>
+        <widget name="ecafe-woocommerce-stock">
+            <conditions>
+                <condition key="widgetType">ecafe-woocommerce-stock</condition>
+            </conditions>
+            <fields>
+                <field type="Woo Stock : Prefix Text" editor_type="LINE">stockPrefix</field>
+                <field type="Woo Stock : Postfix Text" editor_type="LINE">stockPostfix</field>
+                <field type="Woo Stock : Out of Stock Text" editor_type="LINE">stockOOS</field>
+                <field type="Woo Stock : Backorder Text" editor_type="LINE">stockBackorders</field>
+            </fields>
+        </widget>
+	</elementor-widgets>
+</wpml-config>

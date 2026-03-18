@@ -1,0 +1,74 @@
+.admin-bar .ec-scroll-progress.layout_1{
+    top: 32px;
+}
+.ec-scroll-progress.layout_1 {
+    position: fixed;
+    left: 0;
+    top:0;
+    width: 100%;
+    z-index: 999;
+}
+.ec-scroll-progress.layout_1.l1_pos_bottom {
+	top: auto;
+    bottom: 0;
+}
+.ec-scroll-progress.layout_1 .ec-scroll-progress-inner {
+    background-color: rgb(0 0 0 / 60%);
+    height: 3px;
+    width: 100%;
+}
+.ec-scroll-progress.layout_1 .ec-scroll-progressbar {
+    background-color: #ff0505;
+    height: 3px;
+    width: 0%;
+}
+/*layout2*/
+.ec-scroll-progress.layout_2 {
+	position: fixed;
+	display: flex;
+	cursor: pointer;
+	opacity: 0;
+	right: 40px;
+	bottom: 40px;
+	height: 40px;
+	width: 40px;	
+	visibility: hidden;
+	transform: translateY(15px);
+    transition: all .3s linear;
+	z-index: 9999;
+}
+.ec-scroll-progress.layout_2.active-progress {
+	opacity: 1;
+	visibility: visible;
+	transform: translateY(0);
+}
+.ec-scroll-progress.layout_2::after {
+	position: absolute;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center
+	;content: "\25b4";
+	text-align: center;		
+	color: #000;
+	left: 50%;
+	top: 50%;
+	font-size: 30px;transform: translateX(-50%) translateY(-50%);
+	cursor: pointer;
+    transition: all .3s linear;
+}
+.ec-scroll-progress.layout_2 svg path { 
+	fill: #fff; 
+}
+.ec-scroll-progress.layout_2 svg.ec-scroll-progress-wrap path {
+	stroke: #000;
+	stroke-width: 5px;
+	box-sizing:border-box;
+    transition: all .3s linear;
+}
+.ec-scroll-progress.layout_2 svg.ec-scroll-progress-wrap {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.ec-scroll-progress.layout_2.l2_pos_left {right: auto;left: 40px;}

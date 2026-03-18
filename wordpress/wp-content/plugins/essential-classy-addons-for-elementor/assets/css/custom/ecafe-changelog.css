@@ -1,0 +1,84 @@
+.eca-changelog {
+    position: relative;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+}
+
+.eca-changelog .eca-changelog-lists {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.eca-changelog .eca-changelog-lists .eca-changelog-list {
+    position: relative;
+    display: flex;
+    margin: 0 0 10px 0;
+    align-items: center;
+}
+
+.eca-changelog .eca-changelog-lists .eca-changelog-list .eca-changelog-label {
+    position: relative;
+    display: inline-flex;
+    margin-right: 15px;
+}
+
+.eca-changelog .eca-changelog-lists .eca-changelog-list .eca-changelog-label .eca-changelog-label-in {
+    position: relative;
+    display: inline-flex;
+    background: #d84242;
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 5px;
+    min-width: 70px;
+    justify-content: center;
+}
+
+.eca-changelog .eca-cl-header {
+    position: relative;
+    display: flex;
+    color: #000;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding: 0 0 10px 0;
+    margin: 0 0 15px 0;
+}
+
+.eca-changelog .eca-cl-header .eca-cl-icon {
+    font-size: 20px;
+    margin-right: 10px;
+    position: relative;
+    display: inline-flex;
+}
+
+.eca-changelog .eca-cl-header .eca-cl-title {
+    position: relative;
+    display: inline-flex;
+    font-size: 16px;
+    line-height: 1;
+    padding: 0;
+    margin: 0;
+    margin-right: 10px;
+}
+
+.eca-changelog .eca-cl-header .eca-cl-extra-text {
+    position: relative;
+    display: inline-flex;
+    font-size: 12px;
+    font-weight: 400;
+    background: #eee;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+.eca-changelog.one-by-one-anim .eca-changelog-lists .eca-changelog-list {
+	opacity: 0;
+}
+.eca-changelog .eca-changelog-lists .eca-changelog-list p {
+    margin: 0;
+}

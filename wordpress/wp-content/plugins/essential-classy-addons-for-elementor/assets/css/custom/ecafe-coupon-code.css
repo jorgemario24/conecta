@@ -1,0 +1,65 @@
+.ec-coupon-code-wrapper{
+  position: relative;
+  padding: 30px 60px;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(224deg, #000000 49%, #FF0000 100%);
+  border-radius: 15px;
+  box-shadow: 0 10px 10px 0 rgba(0, 0, 0, 0.15);
+ 
+}
+.ec-coupon-code-wrapper .ec-cc-image {
+  width: 100px;
+  border-radius: 5px;
+}
+
+.ec-coupon-code-wrapper .ec-cc-dc-left,
+.ec-coupon-code-wrapper .ec-cc-dc-right{    
+  position: absolute;
+  top: 50%;
+  width: 50px;
+  height: 50px;
+  background: #fff;   
+  border-radius: 50%;
+  transform: translateY(-50%);
+}
+.ec-coupon-code-wrapper .ec-cc-dc-left{
+  left: -25px;
+}
+.ec-coupon-code-wrapper .ec-cc-dc-right {
+  right: -25px;
+}
+
+.ec-coupon-code-wrapper .ec-cc-title {
+  font-size: 30px;
+}
+
+.ec-coupon-code-wrapper .ec-cc-extra-text {
+  font-size: 14px;
+}
+
+.ec-coupon-code-wrapper .ec-cc-wrap {
+  display: flex;
+  align-items: center;
+  margin: 25px auto;
+  width: 100%;
+  justify-content: center;
+  user-select: none;
+}
+
+.ec-coupon-code-wrapper .ec-cc-wrap .ec-cc-coupon {
+  padding: 10px 20px;
+  border: 1px dashed #fff;    
+  border-right: 0;
+}
+
+.ec-coupon-code-wrapper .ec-cc-wrap .ec-cc-button {
+  padding: 10px 20px;
+  color: #FF0000;
+  background: #fff;
+  border: 1px solid #fff;
+  cursor: pointer;
+  width: 100px;
+  user-select: none;
+  transition: all .3s linear;
+}

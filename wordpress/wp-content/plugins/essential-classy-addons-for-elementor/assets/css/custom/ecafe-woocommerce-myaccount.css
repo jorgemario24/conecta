@@ -1,0 +1,34 @@
+.ec-myaccount-wrapper nav.woocommerce-MyAccount-navigation ul {
+    list-style: none;
+	margin: 0;
+    padding: 0;
+}
+.ec-myaccount-wrapper.eclhorizontal .woocommerce {
+    display:flex;
+    flex-direction:column;
+}
+.ec-myaccount-wrapper.eclhorizontal .woocommerce-MyAccount-content {
+    width: 100%;
+}
+.ec-myaccount-wrapper.eclhorizontal .woocommerce .woocommerce-MyAccount-navigation {
+    display: flex;
+    width: 100%;
+}
+.ec-myaccount-wrapper.eclhorizontal .woocommerce .woocommerce-MyAccount-navigation ul{
+    display: flex;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.ec-myaccount-wrapper.eclhorizontal .woocommerce .woocommerce-MyAccount-navigation ul li a{
+    padding:5px;
+}
+.woocommerce .ec-myaccount-wrapper form .show-password-input,
+.woocommerce-page .ec-myaccount-wrapper form .show-password-input {
+    top: 50%;
+    transform: translateY(-50%);
+}
+.ec-myaccount-wrapper.eclvertical .woocommerce .woocommerce-MyAccount-navigation ul li a{display:block}

@@ -1,0 +1,490 @@
+2025-06-29T17:25:39-05:00 CRITICAL Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\conecta\wordpress\wp-includes\Requests\src\Transport\Curl.php on line 510
+
+2025-06-29T17:25:39-05:00 CRITICAL Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\conecta\wordpress\wp-includes\Requests\src\Transport\Curl.php on line 510
+
+2025-06-30T07:39:39-05:00 CRITICAL Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\conecta\wordpress\wp-includes\functions.php on line 7031
+
+2025-06-30T07:39:39-05:00 CRITICAL Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\conecta\wordpress\wp-includes\functions.php on line 7031
+
+2025-06-30T08:38:08-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:38:08-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:43:27-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:43:27-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:44:44-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:44:44-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:47:03-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:47:03-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:47:50-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:47:50-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:50:18-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:50:18-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:50:57-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:50:57-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:51:50-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:51:50-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:52:41-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:52:41-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:53:00-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:53:00-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:55:00-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:55:00-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:56:58-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T08:56:58-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T09:28:43-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T09:28:43-05:00 CRITICAL Uncaught Error: Class "Elementor\Scheme_Typography" not found in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php:593
+Stack trace:
+#0 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php(73): Widget_ACF_Form->register_style_controls()
+#1 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(2433): Widget_ACF_Form->_register_controls()
+#2 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#3 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#4 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\base\widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#5 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\includes\managers\widgets.php(403): Elementor\Widget_Base->get_stack(false)
+#6 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#7 C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\elementor\core\common\modules\ajax\module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#8 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#9 C:\xampp\htdocs\conecta\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#10 C:\xampp\htdocs\conecta\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#11 C:\xampp\htdocs\conecta\wordpress\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#12 {main}
+  thrown in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\advanced-elementor\includes\widgets\acf-form.php on line 593
+
+2025-06-30T10:11:41-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:2) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 25
+
+2025-06-30T10:11:41-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:2) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 25
+
+2025-06-30T10:11:47-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:2) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 25
+
+2025-06-30T10:11:47-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:2) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 25
+
+2025-06-30T10:15:17-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:3) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 30
+
+2025-06-30T10:15:17-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:3) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 30
+
+2025-06-30T10:15:30-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:3) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 30
+
+2025-06-30T10:15:30-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:3) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 30
+
+2025-06-30T10:15:43-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:3) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 30
+
+2025-06-30T10:15:43-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:3) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 30
+
+2025-06-30T10:15:55-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:3) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 30
+
+2025-06-30T10:15:55-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:3) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 30
+
+2025-06-30T10:18:53-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:3) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 30
+
+2025-06-30T10:18:53-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:3) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 30
+
+2025-06-30T10:20:32-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:3) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 30
+
+2025-06-30T10:20:32-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:3) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 30
+
+2025-06-30T10:21:02-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:3) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 30
+
+2025-06-30T10:21:02-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:3) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 30
+
+2025-06-30T10:22:15-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:3) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 30
+
+2025-06-30T10:22:15-05:00 CRITICAL Cannot redeclare mostrar_empresas_conecta() (previously declared in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code:3) in C:\xampp\htdocs\conecta\wordpress\wp-content\plugins\insert-headers-and-footers\includes\class-wpcode-snippet-execute.php(419) : eval()'d code on line 30
+
